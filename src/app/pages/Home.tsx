@@ -18,7 +18,7 @@ import {
 import { ProductCard } from "../components/ProductCard";
 import { getFeaturedProducts, getBestSellers } from "../data/products";
 
-const heroImage = "https://images.unsplash.com/photo-1762522916979-5c80f3f5b0cd?w=1400&q=80";
+const heroImage = "https://i.pinimg.com/736x/c8/75/ff/c875ff8f47c13172feedab43654e6aa3.jpg";
 const aboutImage = "https://images.unsplash.com/photo-1612833833572-4f2709907bc4?w=800&q=80";
 const offerImage = "https://images.unsplash.com/photo-1710196598595-7dcfd465bd77?w=1200&q=80";
 
