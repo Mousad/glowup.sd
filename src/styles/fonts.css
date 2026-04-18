@@ -32,3 +32,6 @@ html, body {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+html, body {
+  overflow-x: hidden;
+}
