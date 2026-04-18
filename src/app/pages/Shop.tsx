@@ -71,7 +71,7 @@ export function Shop() {
             المتجر
           </h1>
           <p className="text-white/70 mt-2" style={{ fontFamily: "Tajawal, sans-serif" }}>
-            {categoryLabels[categoryParam] || "جميع المنتجات"} · {filtered.length} منتج
+            
           </p>
         </div>
       </div>
