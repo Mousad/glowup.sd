@@ -79,7 +79,7 @@ export function Cart() {
                       </div>
                       {/* Price */}
                       <div className="text-[#40635f]" style={{ fontFamily: "Cairo, sans-serif", fontWeight: 700, fontSize: "1.1rem" }}>
-                        {price * item.quantity} ر.س
+                        {price * item.quantity}
                       </div>
                     </div>
                   </div>
