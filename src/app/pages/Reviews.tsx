@@ -20,7 +20,7 @@ const reviews = [
     date: "فبراير 2026",
     rating: 5,
     product: "لوشن الجسم بالتوت والمسك",
-    text: "هذا اللوشن رائع بشكل لا يصدق! الرائحة تدوم طوال اليوم والبشرة تصبح ناعمة جداً من أول استخدام. أنصح به لجميع الفتيات.",
+    text: "هذا اللوشن رائع بشكل لا يصدق! الرائحة تدوم طوال اليوم وا",
     image: "https://images.unsplash.com/photo-1710196598595-7dcfd465bd77?w=60&q=80",
     verified: true,
     likes: 18,
@@ -32,7 +32,7 @@ const reviews = [
     date: "يناير 2026",
     rating: 5,
     product: "ماسك الشعر بالكولاجين",
-    text: "استخدمت هذا الماسك لأول مرة الأسبوع الماضي وشعري تغير تماماً! أصبح أكثر كثافة ونعومة وبريقاً. أحسن منتج جربته حتى الآن.",
+    text: "استخدمت هذا الماسك لأول مرة الأسبوع الماضي وشعري تغير تماماً! أصبح.",
     image: "https://images.unsplash.com/photo-1762522916979-5c80f3f5b0cd?w=60&q=80",
     verified: true,
     likes: 31,
@@ -44,7 +44,7 @@ const reviews = [
     date: "أبريل 2026",
     rating: 4,
     product: "زيت الشعر بالحبة السوداء",
-    text: "منتج ممتاز ونتيجته ملحوظة بعد استخدام منتظم. التغليف أنيق والجودة ممتازة. الشعر أصبح أكثف ملحوظاً بعد شهر من الاستخدام.",
+    text: "منتج ممتاز ونتيجته ملحوظة بعد استخدام منتظم. التغليف أنيق والجودة .  .",
     image: "https://images.unsplash.com/photo-1612833833572-4f2709907bc4?w=60&q=80",
     verified: true,
     likes: 15,
@@ -56,7 +56,7 @@ const reviews = [
     date: "مارس 2026",
     rating: 5,
     product: "سكراب الجسم بالسكر والورد",
-    text: "أفضل سكراب جربته في حياتي! يُزيل الخلايا الميتة بشكل رائع والرائحة منعشة جداً. البشرة تصبح ناعمة كالحرير بعد الاستخدام.",
+    text: "أفضل سكراب جربته في حياتي! يُزيل الخلايا الميتة بشكل رائع والرائحة منعشة جداً. البشرم.",
     image: "https://images.unsplash.com/photo-1710196598595-7dcfd465bd77?w=60&q=80",
     verified: true,
     likes: 42,
@@ -115,7 +115,7 @@ export function Reviews() {
   return (
     <div dir="rtl" style={{ fontFamily: "Tajawal, sans-serif" }} className="min-h-screen bg-white">
       {/* Header */}
-      <div className="bg-[#40635f] py-16 px-4 text-center">
+      <div className="bg-[#40635f] py-10 px-4 text-center">
         <div className="inline-block bg-[#f8bd8e]/20 border border-[#f8bd8e]/40 text-[#f8bd8e] px-4 py-1.5 rounded-full text-sm mb-4">
            آراء عملائنا
         </div>

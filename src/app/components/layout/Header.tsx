@@ -20,12 +20,10 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 bg-white shadow-sm border-b border-[#f0ede8]">
       {/* Top bar */}
-      <div className="bg-[#40635f] text-white text-center py-2 text-sm">
-        <span>🎁 شحن مجاني للطلبات فوق 200 جنية | كود الخصم GLO249</span>
-      </div>
+    
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-12">
           {/* Mobile Menu Button */}
           <button
             className="lg:hidden text-[#40635f] p-2"

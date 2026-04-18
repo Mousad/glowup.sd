@@ -170,6 +170,9 @@ export function Home() {
           ))}
         </div>
       </section>
+        <div className="bg-[#40635f] text-white text-center py-2 text-sm">
+        <span>🎁 شحن مجاني للطلبات فوق 200 جنية | كود الخصم GLO249</span>
+      </div>
 
       {/* ============ CATEGORIES ============ */}
       <section className="py-8 max-w-7xl mx-auto px-4 sm:px-6">
@@ -187,7 +190,7 @@ export function Home() {
       key={cat.id}
       to={`/shop?category=${cat.id}`}
       className={`group relative rounded-3xl overflow-hidden aspect-[4/5] shadow-md hover:shadow-xl transition-all duration-500
-        ${index === 2 ? "col-span-2 mx-auto w-[70%]" : ""}
+        ${index === 2 ? "col-span-2 mx-auto w-[50%]" : ""}
       `}
     >
       <img
@@ -226,8 +229,8 @@ export function Home() {
     
 
 
-      <section className="py-16 bg-[#fdf8f4]">
-  <div className="max-w-7xl mx-auto px-4 sm:px-6">
+      <section className="py-10 bg-[#fdf8f4]">
+  <div className="max-w-2xl mx-auto px-4 sm:px-6">
     
     <div className="flex items-center justify-between mb-10">
       <div>
@@ -259,11 +262,11 @@ export function Home() {
             key={product.id}
             className={`${
               index === 4
-                ? "col-span-2 mx-auto w-[50%] sm:col-span-1 sm:w-full"
+                ? "col-span-2 mx-auto w-[40%] sm:col-span-1 sm:w-full"
                 : ""
             }`}
           >
-            <ProductCard product={product} />
+            <ProductCard product={product}  />
           </div>
         ))}
       </div>
@@ -367,7 +370,7 @@ export function Home() {
             style={{ scrollbarWidth: "none" }}
           >
             {bestSellers.map((product) => (
-              <div key={product.id} className="min-w-[240px] max-w-[240px]">
+              <div key={product.id} className="min-w-[180px] max-w-[200px]">
                 <ProductCard product={product} />
               </div>
             ))}
@@ -481,7 +484,7 @@ export function Home() {
             ماذا تقولن عنا؟
           </h2>
         </div>
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {testimonials.map((t, i) => (
             <div key={i} className="bg-white rounded-3xl p-6 shadow-sm border border-[#f0ede8] hover:shadow-md transition-shadow">
               <div className="flex mb-4">

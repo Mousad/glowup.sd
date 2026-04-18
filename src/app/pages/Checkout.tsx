@@ -302,7 +302,7 @@ export function Checkout() {
                           )}
                           <p className="text-gray-500 text-xs mt-1" style={{ fontFamily: "Tajawal, sans-serif" }}>الكمية: {item.quantity}</p>
                         </div>
-                        <p className="text-[#40635f]" style={{ fontFamily: "Cairo, sans-serif", fontWeight: 700 }}>{price * item.quantity} ر.س</p>
+                        <p className="text-[#40635f]" style={{ fontFamily: "Cairo, sans-serif", fontWeight: 700 }}>{price * item.quantity} ج.م</p>
                       </div>
                     );
                   })}
@@ -331,7 +331,7 @@ export function Checkout() {
                   className="w-full bg-[#f8bd8e] hover:bg-[#f0a96a] text-white py-4 rounded-full transition-all duration-300 hover:shadow-lg"
                   style={{ fontFamily: "Tajawal, sans-serif", fontWeight: 700, fontSize: "1.05rem" }}
                 >
-                  ✅ تأكيد الطلب ({total} ج.م)
+                   تأكيد الطلب ({total} ج.م)
                 </button>
               </div>
             )}
