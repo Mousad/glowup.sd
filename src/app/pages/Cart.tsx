@@ -14,7 +14,7 @@ export function Cart() {
           <h1 style={{ fontFamily: "Cairo, sans-serif", fontWeight: 800, fontSize: "clamp(1.5rem, 3vw, 2.2rem)" }}>
             سلة التسوق
           </h1>
-          <p className="text-white/70 mt-1">{totalItems} منتج في سلتكِ</p>
+        
         </div>
       </div>
 
@@ -128,22 +128,7 @@ export function Cart() {
               </div>
 
               {/* Promo */}
-              <div className="mb-5">
-                <div className="flex gap-2">
-                  <input
-                    type="text"
-                    placeholder="كود الخصم"
-                    className="flex-1 px-3 py-2.5 rounded-xl border border-[#e5e7eb] text-sm focus:outline-none focus:border-[#40635f]"
-                    style={{ fontFamily: "Tajawal, sans-serif" }}
-                  />
-                  <button
-                    className="px-4 py-2.5 bg-[#f8bd8e] hover:bg-[#f0a96a] text-white rounded-xl text-sm transition-colors"
-                    style={{ fontFamily: "Tajawal, sans-serif" }}
-                  >
-                    تطبيق
-                  </button>
-                </div>
-              </div>
+              
 
               <Link
                 to="/checkout"
